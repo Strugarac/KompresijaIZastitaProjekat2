@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "It7E/UTjy2o=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Kosta\\Desktop\\Kompresija i zastita podataka\\Projekat2\\KompresijaProjekat2\\KompresijaProjekat2\\KompresijaProjekat2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kosta\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\microsoft.visualstudio.azure.containers.tools.targets.1.21.0.nupkg.sha512"
+  ],
+  "logs": []
+}

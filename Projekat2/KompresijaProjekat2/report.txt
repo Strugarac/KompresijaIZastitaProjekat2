@@ -1,0 +1,3 @@
+Fajl se porkece tako sto se u visual studio 2022 za izvrsni fajl postavi KopresijaProjekat2 i pokrene se. 
+Otvara se terminal, koji ispisuje LDPC matricu sa zadaatim argumentima, nakon toga se ispisuje cela tabela sindroma i korektora,
+a zatim se pokrece Gallager B Algoritam i ispisuje se potrebne podatke.
